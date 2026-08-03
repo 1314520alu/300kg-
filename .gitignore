@@ -1,12 +1,3 @@
 # Python
 __pycache__/
 *.pyc
-
-# 原始飞行数据（单文件超 100MB，不适合直接进 Git）
-*.bin
-*.BIN
-*.log
-*.rlog
-
-# 分析中间缓存
-*.npz
