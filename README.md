@@ -10,4 +10,9 @@ ArduPilot 飞行日志分析、振动/姿态/PID 调参脚本与方案。
 
 ## 原始数据
 
-`.bin` / `.log` / `.rlog` 文件体积较大，未纳入版本库，请本地保留。
+`.bin` / `.log` / `.rlog` / `.npz` 等大文件通过 **Git LFS** 管理。克隆仓库前请先安装 [Git LFS](https://git-lfs.com/)，然后执行：
+
+```bash
+git lfs install
+git clone https://github.com/1314520alu/300kg-.git
+```
