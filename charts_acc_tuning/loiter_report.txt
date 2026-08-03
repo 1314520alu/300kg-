@@ -1,0 +1,112 @@
+﻿
+--- 2026-07-31 09-23-15( Loiter/浣嶇疆鍙傛暟 ---
+  LOIT_SPEED_MS          = 12.5  [!] 鍋忓ぇ锛?00kg鏄撳啿杩囧ご
+  LOIT_ACC_MAX_M         = 4.572916
+  LOIT_BRK_ACC_M         = 2.5  [!] 鍒硅溅鍋忓急
+  LOIT_BRK_DELAY         = 1.0
+  LOIT_ANG_MAX           = 25.0
+  LOIT_OPTIONS           = 1.0
+  LOIT_BRK_JRK_M         = 5.0
+  PSC_NE_POS_P           = 1.0
+  PSC_NE_VEL_P           = 2.0
+  PSC_NE_VEL_I           = 1.0
+  PSC_NE_VEL_D           = 0.25
+  PSC_D_POS_P            = 1.0
+  PSC_D_VEL_P            = 5.0
+  PSC_D_ACC_P            = 0.025
+  PHLD_BRK_RATE          = 8.0
+  PHLD_BRK_ANGLE         = 30.0
+  ATC_ANG_RLL_P          = 3.5
+  ATC_ANG_PIT_P          = 3.0
+  ATC_INPUT_TC           = 0.3
+  ATC_RAT_RLL_P          = 0.18
+  ATC_RAT_RLL_D          = 0.018
+  ATC_THR_MIX_MIN        = 0.2
+  EK3_POSNE_M_NSE        = 0.5
+  GPS_HDOP_GOOD          = 140.0
+
+======================================================================
+2026-07-31 09-23-15(
+======================================================================
+Loiter 鏃舵鏁? 2
+
+  Loiter #1: 939-950s (11s)
+    Roll:  std=3.43掳 p95|roll|=7.91掳 max=9.7掳
+    Pitch: std=5.22掳 p95|pitch|=12.54掳
+    鏈熸湜鍊捐: std=3.16掳 p95=11.23掳 max=13.4掳
+    瀹為檯鍊捐: std=4.19掳 p95=14.76掳
+    鍦伴€? mean=0.38 max=1.34 m/s std=0.32
+    楂樺害: std=0.10m range=0.35m
+    Roll 鏅冨姩棰戠巼浼扮畻: ~0.32 Hz (杩囬浂娆℃暟/鏃堕暱)
+    鍊捐璺熻釜璇樊: roll p95=2.18掳 pitch p95=2.88掳
+
+  Loiter #2: 1843-1850s (7s)
+    Roll:  std=4.56掳 p95|roll|=7.68掳 max=9.9掳
+    Pitch: std=4.37掳 p95|pitch|=8.27掳
+    鏈熸湜鍊捐: std=2.29掳 p95=7.39掳 max=9.2掳
+    瀹為檯鍊捐: std=3.11掳 p95=10.22掳
+    鍦伴€? mean=0.47 max=0.90 m/s std=0.22
+    楂樺害: std=0.07m range=0.24m
+    Roll 鏅冨姩棰戠巼浼扮畻: ~0.36 Hz (杩囬浂娆℃暟/鏃堕暱)
+    鍊捐璺熻釜璇樊: roll p95=2.27掳 pitch p95=3.15掳
+
+--- 2026-07-30 19-42-01( Loiter/浣嶇疆鍙傛暟 ---
+  LOIT_SPEED_MS          = 12.5  [!] 鍋忓ぇ锛?00kg鏄撳啿杩囧ご
+  LOIT_ACC_MAX_M         = 4.572916
+  LOIT_BRK_ACC_M         = 2.5  [!] 鍒硅溅鍋忓急
+  LOIT_BRK_DELAY         = 1.0
+  LOIT_ANG_MAX           = 25.0
+  LOIT_OPTIONS           = 1.0
+  LOIT_BRK_JRK_M         = 5.0
+  PSC_NE_POS_P           = 1.0
+  PSC_NE_VEL_P           = 2.0
+  PSC_NE_VEL_I           = 1.0
+  PSC_NE_VEL_D           = 0.25
+  PSC_D_POS_P            = 1.0
+  PSC_D_VEL_P            = 5.0
+  PSC_D_ACC_P            = 0.03
+  PHLD_BRK_RATE          = 8.0
+  PHLD_BRK_ANGLE         = 30.0
+  ATC_ANG_RLL_P          = 3.0
+  ATC_ANG_PIT_P          = 3.0
+  ATC_INPUT_TC           = 0.25
+  ATC_RAT_RLL_P          = 0.16
+  ATC_RAT_RLL_D          = 0.009
+  ATC_THR_MIX_MIN        = 0.1
+  EK3_POSNE_M_NSE        = 0.5
+  GPS_HDOP_GOOD          = 140.0
+
+======================================================================
+2026-07-30 19-42-01(
+======================================================================
+Loiter 鏃舵鏁? 3
+
+  Loiter #1: 158-165s (7s)
+    Roll:  std=2.37掳 p95|roll|=7.18掳 max=7.6掳
+    Pitch: std=1.03掳 p95|pitch|=3.83掳
+    鏈熸湜鍊捐: std=2.77掳 p95=7.52掳 max=7.7掳
+    瀹為檯鍊捐: std=2.37掳 p95=7.86掳
+    鍦伴€? mean=0.25 max=0.75 m/s std=0.27
+    楂樺害: std=0.14m range=0.46m
+    Roll 鏅冨姩棰戠巼浼扮畻: ~0.15 Hz (杩囬浂娆℃暟/鏃堕暱)
+    鍊捐璺熻釜璇樊: roll p95=6.39掳 pitch p95=2.47掳
+
+  Loiter #2: 524-530s (6s)
+    Roll:  std=3.07掳 p95|roll|=6.04掳 max=7.1掳
+    Pitch: std=2.53掳 p95|pitch|=4.08掳
+    鏈熸湜鍊捐: std=1.56掳 p95=5.37掳 max=5.6掳
+    瀹為檯鍊捐: std=2.14掳 p95=7.13掳
+    鍦伴€? mean=0.27 max=0.60 m/s std=0.16
+    楂樺害: std=0.05m range=0.18m
+    Roll 鏅冨姩棰戠巼浼扮畻: ~0.36 Hz (杩囬浂娆℃暟/鏃堕暱)
+    鍊捐璺熻釜璇樊: roll p95=2.15掳 pitch p95=1.46掳
+
+  Loiter #3: 690-700s (10s)
+    Roll:  std=3.58掳 p95|roll|=6.20掳 max=8.9掳
+    Pitch: std=2.05掳 p95|pitch|=3.74掳
+    鏈熸湜鍊捐: std=1.32掳 p95=5.05掳 max=6.6掳
+    瀹為檯鍊捐: std=1.89掳 p95=6.51掳
+    鍦伴€? mean=0.29 max=0.60 m/s std=0.12
+    楂樺害: std=0.12m range=0.40m
+    Roll 鏅冨姩棰戠巼浼扮畻: ~0.35 Hz (杩囬浂娆℃暟/鏃堕暱)
+    鍊捐璺熻釜璇樊: roll p95=2.04掳 pitch p95=1.53掳

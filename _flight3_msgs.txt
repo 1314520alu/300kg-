@@ -1,0 +1,13 @@
+  3204.38  ArduCopter V4.7.0 (1511f271)
+  3204.38  ChibiOS: 4f34e217
+  3204.38  CUAV-X7 002E0030 30335103 33333437
+  3204.38  Param space used: 1612/5376
+  3204.38  RC Protocol: SBUS
+  3204.38  RCOut: PWM:1-14
+  3204.38  New mission
+  3204.38  New rally
+  3204.38  New fence
+  3204.38  Frame: DODECAHEXA/X
+  3204.38  GPS 1: probing for NMEA at 230400 baud
+  3204.38  NMEA 1 "UM982" "R4.10Build11826" "2023/11/24"
+  4677.39  PreArm: DroneCAN: Duplicate Node hobbywing.esc../1

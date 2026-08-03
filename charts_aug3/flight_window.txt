@@ -1,0 +1,5 @@
+path=C:\Users\alu\Desktop\300kg飞机\2026-08-03 15-43-03第5次试飞.bin
+fly=60.042853,224.542984
+hands_off=[(np.float64(52.043151), np.float64(63.042986)), (np.float64(150.842822), np.float64(189.042941)), (np.float64(204.242846), np.float64(211.342939)), (np.float64(223.443082), np.float64(253.04285))]
+INS_GYRO_FILTER=12.0
+FLTD=6.0

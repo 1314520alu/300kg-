@@ -1,0 +1,138 @@
+﻿
+========================================================================
+7/31  GPS 閰嶇疆 (2026-07-31 09-23-15(绗竴娆￠琛?璋冩暣瑙掑姞閫熷害).log)
+========================================================================
+  GPS1_TYPE              = 25.0  (DroneCAN/MovingBaseline?)
+  GPS2_TYPE              = 0.0
+  GPS_PRIMARY            = 0.0
+  GPS_AUTO_SWITCH        = 1.0
+  GPS_BLEND_MASK         = 5.0
+  GPS1_POS_X             = 0.0
+  GPS1_POS_Y             = 0.52  (Y>0 = 椋炴帶鍓嶆柟/鍙虫柟鏈轰綋绯伙紝闇€瀵圭収瀹夎)
+  GPS1_POS_Z             = 0.0
+  GPS1_DELAY_MS          = 0.0
+  GPS1_RATE_MS           = 200.0
+  GPS1_GNSS_MODE         = 0.0
+  GPS1_COM_PORT          = 1.0
+  GPS1_CAN_NODEID        = 0.0
+  GPS1_MB_TYPE           = 1.0  (Moving Baseline 鍙屽ぉ绾胯埅鍚?
+  GPS1_MB_OFS_X          = 0.0
+  GPS1_MB_OFS_Y          = 1.04
+  GPS1_MB_OFS_Z          = 0.0
+  EK3_SRC1_POSXY         = 3.0
+  EK3_SRC1_VELXY         = 3.0
+  EK3_SRC1_YAW           = 3.0
+  EK3_GPS_CHECK          = 31.0
+  EK3_POSNE_M_NSE        = 0.5
+  GPS_HDOP_GOOD          = 140.0
+  GPS_NAVFILTER          = 8.0
+  GPS_MIN_ELEV           = -100.0
+  AHRS_GPS_MINSATS       = 6.0
+  COMPASS_USE            = 1.0
+
+  鏃ュ織涓?GPS 瀹炰緥: [0]
+
+  GPS1 (primary)  n=5176  t=0-1927s
+    瀹氫綅鐘舵€? 3D (mode鍊?median=3)
+      3D: 100.0%
+    鍗槦鏁? min=28 mean=28.0 max=28
+    HDOP: min=0.60 mean=0.60 p95=0.60 max=0.70
+    鍦伴€? mean=0.75 max=5.67 m/s
+    楂樺害: mean=308.1 std=4.34m range=13.7m
+    GPS Yaw: mean=164.4掳 std=22.91掳 (鍙屽ぉ绾胯埅鍚?
+    [!] 浣嶇疆璺冲彉: 9 娆?(>5m/s绛夋晥), 鏈€澶?5.5 m/s @ t=1099.1s
+    浣庨€熸椂娈典綅缃姈鍔? 鏍锋湰=2426 (鍦伴€?0.5m/s)
+
+  GPA 绮惧害 (GPS1):
+    姘村钩绮惧害 HAcc: mean=1.44m p95=1.48m max=1.55m
+    鍨傜洿绮惧害 VAcc: mean=1.91m p95=1.99m
+    鑸悜绮惧害 YAcc: mean=0.286掳 p95=0.323掳 (鍙屽ぉ绾?
+
+  椋炶娈? (15-87s) GPS1:
+    鍗槦 mean=28  HDOP mean=0.63 p95=0.70
+    3D fix鍗犳瘮=100%  RTK=0%
+
+  椋炶娈? (647-657s) GPS1:
+    鍗槦 mean=28  HDOP mean=0.60 p95=0.60
+    3D fix鍗犳瘮=100%  RTK=0%
+
+  椋炶娈? (849-1429s) GPS1:
+    鍗槦 mean=28  HDOP mean=0.60 p95=0.60
+    3D fix鍗犳瘮=100%  RTK=0%
+
+  椋炶娈? (1615-1912s) GPS1:
+    鍗槦 mean=28  HDOP mean=0.60 p95=0.60
+    3D fix鍗犳瘮=100%  RTK=0%
+
+  GPS/EKF 鐩稿叧娑堟伅 (2鏉?:
+    t=0s: GPS 1: probing for NMEA at 230400 baud
+    t=0s: NMEA 1 "UM982" "R4.10Build11826" "2023/11/24"
+
+========================================================================
+7/30  GPS 閰嶇疆 (2026-07-30 19-42-01(绗竴娆′笂鐢佃瘯椋?.log)
+========================================================================
+  GPS1_TYPE              = 25.0  (DroneCAN/MovingBaseline?)
+  GPS2_TYPE              = 0.0
+  GPS_PRIMARY            = 0.0
+  GPS_AUTO_SWITCH        = 1.0
+  GPS_BLEND_MASK         = 5.0
+  GPS1_POS_X             = 0.0
+  GPS1_POS_Y             = 0.52  (Y>0 = 椋炴帶鍓嶆柟/鍙虫柟鏈轰綋绯伙紝闇€瀵圭収瀹夎)
+  GPS1_POS_Z             = 0.0
+  GPS1_DELAY_MS          = 0.0
+  GPS1_RATE_MS           = 200.0
+  GPS1_GNSS_MODE         = 0.0
+  GPS1_COM_PORT          = 1.0
+  GPS1_CAN_NODEID        = 0.0
+  GPS1_MB_TYPE           = 1.0  (Moving Baseline 鍙屽ぉ绾胯埅鍚?
+  GPS1_MB_OFS_X          = 0.0
+  GPS1_MB_OFS_Y          = 1.04
+  GPS1_MB_OFS_Z          = 0.0
+  EK3_SRC1_POSXY         = 3.0
+  EK3_SRC1_VELXY         = 3.0
+  EK3_SRC1_YAW           = 3.0
+  EK3_GPS_CHECK          = 31.0
+  EK3_POSNE_M_NSE        = 0.5
+  GPS_HDOP_GOOD          = 140.0
+  GPS_NAVFILTER          = 8.0
+  GPS_MIN_ELEV           = -100.0
+  AHRS_GPS_MINSATS       = 6.0
+  COMPASS_USE            = 1.0
+
+  鏃ュ織涓?GPS 瀹炰緥: [0]
+
+  GPS1 (primary)  n=5469  t=0-1466s
+    瀹氫綅鐘舵€? 3D (mode鍊?median=3)
+      3D: 100.0%
+    鍗槦鏁? min=28 mean=28.0 max=28
+    HDOP: min=0.60 mean=0.62 p95=0.70 max=0.70
+    鍦伴€? mean=0.42 max=4.73 m/s
+    楂樺害: mean=309.1 std=5.22m range=19.6m
+    GPS Yaw: mean=169.2掳 std=11.59掳 (鍙屽ぉ绾胯埅鍚?
+    浣嶇疆杩炵画鎬? 姝ｅ父 (鏃?5m/s璺冲彉)
+    浣庨€熸椂娈典綅缃姈鍔? 鏍锋湰=3623 (鍦伴€?0.5m/s)
+
+  GPA 绮惧害 (GPS1):
+    姘村钩绮惧害 HAcc: mean=1.52m p95=1.56m max=1.61m
+    鍨傜洿绮惧害 VAcc: mean=2.04m p95=2.22m
+    鑸悜绮惧害 YAcc: mean=0.300掳 p95=0.355掳 (鍙屽ぉ绾?
+
+  椋炶娈? (108-180s) GPS1:
+    鍗槦 mean=28  HDOP mean=0.60 p95=0.60
+    3D fix鍗犳瘮=100%  RTK=0%
+
+  椋炶娈? (224-288s) GPS1:
+    鍗槦 mean=28  HDOP mean=0.66 p95=0.70
+    3D fix鍗犳瘮=100%  RTK=0%
+
+  椋炶娈? (444-1072s) GPS1:
+    鍗槦 mean=28  HDOP mean=0.62 p95=0.70
+    3D fix鍗犳瘮=100%  RTK=0%
+
+  椋炶娈? (1252-1451s) GPS1:
+    鍗槦 mean=28  HDOP mean=0.61 p95=0.70
+    3D fix鍗犳瘮=100%  RTK=0%
+
+  GPS/EKF 鐩稿叧娑堟伅 (2鏉?:
+    t=0s: GPS 1: probing for NMEA at 230400 baud
+    t=0s: NMEA 1 "UM982" "R4.10Build11826" "2023/11/24"

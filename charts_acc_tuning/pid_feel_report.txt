@@ -1,0 +1,2092 @@
+[
+  {
+    "label": "7/30 首飞",
+    "rs": {
+      "des_at_limit_pct": 100.0,
+      "act_at_limit_pct": 100.0,
+      "max_des": 52.98979,
+      "max_act": 57.85288,
+      "lag_p95": 15.250454300000001,
+      "lag_mean": 5.464586185165192
+    },
+    "mb": {
+      "roll_err_p95": 3.109336619999999,
+      "roll_err_std": 1.6477442022346516
+    },
+    "ovs": [
+      {
+        "overshoot": 2.8554703000000003,
+        "settle": 0.40000600000001896,
+        "stick_mag": 124.0
+      },
+      {
+        "overshoot": 4.9478290000000005,
+        "settle": 0.8997939999999858,
+        "stick_mag": 160.0
+      },
+      {
+        "overshoot": 4.9478290000000005,
+        "settle": 0.7997709999999643,
+        "stick_mag": 136.0
+      },
+      {
+        "overshoot": 4.115397,
+        "settle": 0.9997549999999933,
+        "stick_mag": 123.0
+      },
+      {
+        "overshoot": 5.2266110999999995,
+        "settle": 0.700035000000014,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 5.444761,
+        "settle": 0.9997959999999466,
+        "stick_mag": 254.0
+      },
+      {
+        "overshoot": 5.444761,
+        "settle": 0.8997879999999441,
+        "stick_mag": 198.0
+      },
+      {
+        "overshoot": 3.8305781,
+        "settle": 0.7997890000000325,
+        "stick_mag": 229.0
+      },
+      {
+        "overshoot": 3.8305781,
+        "settle": 0.7000160000000051,
+        "stick_mag": 225.0
+      },
+      {
+        "overshoot": 3.8305781,
+        "settle": 0.6000169999999798,
+        "stick_mag": 192.0
+      },
+      {
+        "overshoot": 3.7814729999999996,
+        "settle": 0.8999969999999848,
+        "stick_mag": 138.0
+      },
+      {
+        "overshoot": 3.7814729999999996,
+        "settle": 0.7999929999999722,
+        "stick_mag": 144.0
+      },
+      {
+        "overshoot": 7.4734135,
+        "settle": 0.9999910000000227,
+        "stick_mag": 206.0
+      },
+      {
+        "overshoot": 7.4734135,
+        "settle": 0.899960999999962,
+        "stick_mag": 243.0
+      },
+      {
+        "overshoot": 7.4734135,
+        "settle": 0.8000349999999798,
+        "stick_mag": 233.0
+      },
+      {
+        "overshoot": 7.4734135,
+        "settle": 0.89994200000001,
+        "stick_mag": 317.0
+      },
+      {
+        "overshoot": 7.4734135,
+        "settle": 0.7999780000000101,
+        "stick_mag": 335.0
+      },
+      {
+        "overshoot": 7.4734135,
+        "settle": 0.6999640000000227,
+        "stick_mag": 179.0
+      },
+      {
+        "overshoot": 10.005407799999999,
+        "settle": 1.0000120000000834,
+        "stick_mag": 378.0
+      },
+      {
+        "overshoot": 10.005407799999999,
+        "settle": 0.9000290000000177,
+        "stick_mag": 340.0
+      },
+      {
+        "overshoot": 10.005407799999999,
+        "settle": 0.8000450000000683,
+        "stick_mag": 211.0
+      },
+      {
+        "overshoot": 5.3156487,
+        "settle": 0.8003019999999879,
+        "stick_mag": 239.0
+      },
+      {
+        "overshoot": 5.3156487,
+        "settle": 0.7002929999999878,
+        "stick_mag": 243.0
+      },
+      {
+        "overshoot": 1.6765860000000004,
+        "settle": 0.699999000000048,
+        "stick_mag": 133.0
+      },
+      {
+        "overshoot": 1.6765860000000004,
+        "settle": 0.5997740000000249,
+        "stick_mag": 123.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 0.8999570000000858,
+        "stick_mag": 256.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 0.799769000000083,
+        "stick_mag": 254.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 1.0000089999999773,
+        "stick_mag": 187.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 0.9000429999999824,
+        "stick_mag": 208.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 0.8000540000000456,
+        "stick_mag": 164.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 1.999998000000005,
+        "stick_mag": 137.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 1.8999390000000176,
+        "stick_mag": 178.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 0.9997730000000047,
+        "stick_mag": 270.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 0.8996759999999995,
+        "stick_mag": 278.0
+      },
+      {
+        "overshoot": 10.132459,
+        "settle": 0.8000020000000632,
+        "stick_mag": 188.0
+      },
+      {
+        "overshoot": 2.0940959,
+        "settle": 0.5999729999999772,
+        "stick_mag": 158.0
+      },
+      {
+        "overshoot": 2.0940959,
+        "settle": 0.5000139999999647,
+        "stick_mag": 137.0
+      },
+      {
+        "overshoot": 3.7608149999999996,
+        "settle": 0.7999959999999646,
+        "stick_mag": 140.0
+      },
+      {
+        "overshoot": 2.3084125,
+        "settle": 0.7000110000000177,
+        "stick_mag": 155.0
+      },
+      {
+        "overshoot": 2.3084125,
+        "settle": 0.599741999999992,
+        "stick_mag": 137.0
+      },
+      {
+        "overshoot": 8.1864858,
+        "settle": 0.7000259999999798,
+        "stick_mag": 137.0
+      },
+      {
+        "overshoot": 8.1864858,
+        "settle": 0.6000420000000304,
+        "stick_mag": 122.0
+      },
+      {
+        "overshoot": 8.1864858,
+        "settle": 1.0000250000000506,
+        "stick_mag": 279.0
+      },
+      {
+        "overshoot": 8.1864858,
+        "settle": 0.8999360000000252,
+        "stick_mag": 200.0
+      },
+      {
+        "overshoot": 2.5857205,
+        "settle": 0.7002669999999398,
+        "stick_mag": 121.0
+      },
+      {
+        "overshoot": 7.0077497,
+        "settle": 0.8000180000000228,
+        "stick_mag": 151.0
+      },
+      {
+        "overshoot": 7.0077497,
+        "settle": 0.7000249999999824,
+        "stick_mag": 149.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 0.6997239999999465,
+        "stick_mag": 253.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 0.5997790000000123,
+        "stick_mag": 230.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 0.4997730000000047,
+        "stick_mag": 212.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 2.09995600000002,
+        "stick_mag": 192.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 2.0002969999999323,
+        "stick_mag": 132.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 0.9002689999999802,
+        "stick_mag": 356.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 0.8002569999999878,
+        "stick_mag": 311.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 0.7002780000000257,
+        "stick_mag": 130.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 1.1000289999999495,
+        "stick_mag": 425.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 1.0000049999999874,
+        "stick_mag": 432.0
+      },
+      {
+        "overshoot": 7.843262,
+        "settle": 0.9000129999999444,
+        "stick_mag": 395.0
+      },
+      {
+        "overshoot": 5.0846578000000004,
+        "settle": 0.700266000000056,
+        "stick_mag": 214.0
+      },
+      {
+        "overshoot": 5.0846578000000004,
+        "settle": 0.600257000000056,
+        "stick_mag": 211.0
+      },
+      {
+        "overshoot": 5.0846578000000004,
+        "settle": 0.5002500000000509,
+        "stick_mag": 179.0
+      },
+      {
+        "overshoot": 12.700996,
+        "settle": 0.7000070000000278,
+        "stick_mag": 227.0
+      },
+      {
+        "overshoot": 12.700996,
+        "settle": 0.6000150000000986,
+        "stick_mag": 225.0
+      },
+      {
+        "overshoot": 12.700996,
+        "settle": 1.2002290000000357,
+        "stick_mag": 426.0
+      },
+      {
+        "overshoot": 12.700996,
+        "settle": 1.1002170000000433,
+        "stick_mag": 429.0
+      },
+      {
+        "overshoot": 12.700996,
+        "settle": 1.0002060000000483,
+        "stick_mag": 364.0
+      },
+      {
+        "overshoot": 3.6462630000000003,
+        "settle": 0.6002429999999777,
+        "stick_mag": 155.0
+      },
+      {
+        "overshoot": 3.6462630000000003,
+        "settle": 0.5002629999999044,
+        "stick_mag": 137.0
+      },
+      {
+        "overshoot": 3.6462630000000003,
+        "settle": 0.6000440000000253,
+        "stick_mag": 158.0
+      },
+      {
+        "overshoot": 3.6462630000000003,
+        "settle": 0.5000350000000253,
+        "stick_mag": 141.0
+      },
+      {
+        "overshoot": 2.914168,
+        "settle": 0.6997269999999389,
+        "stick_mag": 127.0
+      },
+      {
+        "overshoot": 2.914168,
+        "settle": 0.5996969999999919,
+        "stick_mag": 128.0
+      },
+      {
+        "overshoot": 3.632581,
+        "settle": 0.9000049999999646,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 3.632581,
+        "settle": 0.799987000000101,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 2.7984570000000004,
+        "settle": 0.8000089999998181,
+        "stick_mag": 170.0
+      },
+      {
+        "overshoot": 2.7984570000000004,
+        "settle": 0.6999869999999646,
+        "stick_mag": 162.0
+      },
+      {
+        "overshoot": 2.8240863330000003,
+        "settle": null,
+        "stick_mag": 156.0
+      },
+      {
+        "overshoot": 2.8240863330000003,
+        "settle": null,
+        "stick_mag": 143.0
+      },
+      {
+        "overshoot": 4.442520999999999,
+        "settle": 0.8999929999999949,
+        "stick_mag": 124.0
+      },
+      {
+        "overshoot": 11.053695000000001,
+        "settle": 0.8998269999999593,
+        "stick_mag": 275.0
+      },
+      {
+        "overshoot": 11.053695000000001,
+        "settle": 0.799780999999939,
+        "stick_mag": 287.0
+      },
+      {
+        "overshoot": 11.053695000000001,
+        "settle": 0.7000449999998182,
+        "stick_mag": 175.0
+      },
+      {
+        "overshoot": 11.053695000000001,
+        "settle": 0.9999969999998939,
+        "stick_mag": 207.0
+      },
+      {
+        "overshoot": 11.053695000000001,
+        "settle": 0.8999989999999798,
+        "stick_mag": 158.0
+      },
+      {
+        "overshoot": 11.053695000000001,
+        "settle": 3.6999410000000807,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 11.053695000000001,
+        "settle": 3.599668000000065,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 11.053695000000001,
+        "settle": 3.4996799999998984,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 9.533971000000001,
+        "settle": 0.7999210000000403,
+        "stick_mag": 384.0
+      },
+      {
+        "overshoot": 9.533971000000001,
+        "settle": 0.699973,
+        "stick_mag": 355.0
+      },
+      {
+        "overshoot": 9.533971000000001,
+        "settle": 0.5999910000000455,
+        "stick_mag": 244.0
+      },
+      {
+        "overshoot": 9.533971000000001,
+        "settle": 1.199783000000025,
+        "stick_mag": 347.0
+      },
+      {
+        "overshoot": 9.533971000000001,
+        "settle": 1.0999839999999494,
+        "stick_mag": 360.0
+      },
+      {
+        "overshoot": 9.533971000000001,
+        "settle": 0.49977899999998954,
+        "stick_mag": 218.0
+      },
+      {
+        "overshoot": 9.533971000000001,
+        "settle": 0.3997070000000349,
+        "stick_mag": 190.0
+      },
+      {
+        "overshoot": 2.0703426,
+        "settle": 0.5000549999999748,
+        "stick_mag": 125.0
+      },
+      {
+        "overshoot": 2.3978200000000003,
+        "settle": 0.6997900000001209,
+        "stick_mag": 121.0
+      },
+      {
+        "overshoot": 7.655781000000001,
+        "settle": 0.8002630000000863,
+        "stick_mag": 212.0
+      },
+      {
+        "overshoot": 7.655781000000001,
+        "settle": 0.7002380000001267,
+        "stick_mag": 229.0
+      },
+      {
+        "overshoot": 7.655781000000001,
+        "settle": 0.6002340000000004,
+        "stick_mag": 200.0
+      },
+      {
+        "overshoot": 7.655781000000001,
+        "settle": 0.8000879999999597,
+        "stick_mag": 179.0
+      },
+      {
+        "overshoot": 7.655781000000001,
+        "settle": 0.7001080000000002,
+        "stick_mag": 134.0
+      },
+      {
+        "overshoot": 2.054224,
+        "settle": 0.6999990000001617,
+        "stick_mag": 129.0
+      },
+      {
+        "overshoot": 2.6239740000000005,
+        "settle": 0.5999699999999848,
+        "stick_mag": 137.0
+      },
+      {
+        "overshoot": 10.128063000000001,
+        "settle": 1.2002399999998943,
+        "stick_mag": 331.0
+      },
+      {
+        "overshoot": 10.128063000000001,
+        "settle": 1.1002280000000155,
+        "stick_mag": 299.0
+      },
+      {
+        "overshoot": 6.9745939,
+        "settle": 0.6999860000000808,
+        "stick_mag": 246.0
+      },
+      {
+        "overshoot": 6.9745939,
+        "settle": 0.6000169999999798,
+        "stick_mag": 266.0
+      },
+      {
+        "overshoot": 6.9745939,
+        "settle": 0.49999099999990904,
+        "stick_mag": 225.0
+      },
+      {
+        "overshoot": 4.714941,
+        "settle": 0.8995079999999689,
+        "stick_mag": 140.0
+      },
+      {
+        "overshoot": 4.714941,
+        "settle": 0.7991029999998318,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 3.096311,
+        "settle": 0.6000719999999546,
+        "stick_mag": 124.0
+      },
+      {
+        "overshoot": 3.096311,
+        "settle": 0.5000760000000355,
+        "stick_mag": 134.0
+      },
+      {
+        "overshoot": 1.7958990000000001,
+        "settle": 0.7000399999999445,
+        "stick_mag": 138.0
+      },
+      {
+        "overshoot": 1.5364489999999997,
+        "settle": 0.6003150000001369,
+        "stick_mag": 128.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 0.7000100000000202,
+        "stick_mag": 163.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 0.5999329999999645,
+        "stick_mag": 138.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 0.6997340000000349,
+        "stick_mag": 235.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 0.599713999999949,
+        "stick_mag": 216.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 0.49969800000008036,
+        "stick_mag": 223.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 1.0000190000000657,
+        "stick_mag": 134.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 0.9000160000000506,
+        "stick_mag": 178.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 0.8000079999999343,
+        "stick_mag": 185.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 1.5000279999999293,
+        "stick_mag": 281.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 1.4000189999999293,
+        "stick_mag": 425.0
+      },
+      {
+        "overshoot": 10.535926,
+        "settle": 1.2999919999999747,
+        "stick_mag": 221.0
+      },
+      {
+        "overshoot": 8.6190491,
+        "settle": 0.600247999999965,
+        "stick_mag": 289.0
+      },
+      {
+        "overshoot": 8.6190491,
+        "settle": 0.5002469999999448,
+        "stick_mag": 172.0
+      },
+      {
+        "overshoot": 13.5336,
+        "settle": 1.4000579999999445,
+        "stick_mag": 371.0
+      },
+      {
+        "overshoot": 13.5336,
+        "settle": 1.3000720000000001,
+        "stick_mag": 370.0
+      },
+      {
+        "overshoot": 13.5336,
+        "settle": 1.1998249999999189,
+        "stick_mag": 277.0
+      },
+      {
+        "overshoot": 3.6042005,
+        "settle": 0.7002370000000155,
+        "stick_mag": 154.0
+      },
+      {
+        "overshoot": 3.6042005,
+        "settle": 0.6002209999999195,
+        "stick_mag": 150.0
+      },
+      {
+        "overshoot": 3.188406,
+        "settle": 0.6999820000000909,
+        "stick_mag": 143.0
+      }
+    ],
+    "parm": {
+      "ATC_RAT_RLL_P": 0.16,
+      "ATC_RAT_RLL_I": 0.18,
+      "ATC_RAT_RLL_D": 0.009,
+      "ATC_RAT_PIT_P": 0.16,
+      "ATC_RAT_PIT_I": 0.16,
+      "ATC_RAT_PIT_D": 0.006,
+      "ATC_ANG_RLL_P": 3.0,
+      "ATC_ANG_PIT_P": 3.0,
+      "ATC_INPUT_TC": 0.25,
+      "ATC_RATE_R_MAX": 0.0,
+      "ATC_RATE_P_MAX": 0.0,
+      "ATC_ACC_R_MAX": 80.0,
+      "ATC_ACC_P_MAX": 80.0,
+      "ATC_ANGLE_MAX": 25.0,
+      "LOIT_SPEED_MS": 12.5,
+      "LOIT_BRK_ACC_M": 2.5,
+      "LOIT_ACC_MAX_M": 4.572916,
+      "PSC_NE_VEL_P": 2.0,
+      "PSC_NE_VEL_I": 1.0,
+      "PSC_NE_POS_P": 1.0,
+      "PSC_NE_VEL_D": 0.25
+    }
+  },
+  {
+    "label": "7/31 调参后",
+    "rs": {
+      "des_at_limit_pct": 0.06734006734006734,
+      "act_at_limit_pct": 0.13468013468013468,
+      "max_des": 60.0428,
+      "max_act": 61.03274,
+      "lag_p95": 19.324593699999937,
+      "lag_mean": 6.560664950973935
+    },
+    "mb": {
+      "roll_err_p95": 3.829029311999999,
+      "roll_err_std": 1.7162854560176377
+    },
+    "ovs": [
+      {
+        "overshoot": 6.843705999999999,
+        "settle": 1.0000310000000354,
+        "stick_mag": 299.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 0.9002300000001924,
+        "stick_mag": 284.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 0.8001209999999901,
+        "stick_mag": 211.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 1.1999909999999545,
+        "stick_mag": 324.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 1.099775000000136,
+        "stick_mag": 292.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 0.9001330000000962,
+        "stick_mag": 324.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 0.7999290000000201,
+        "stick_mag": 193.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 2.1999829999999747,
+        "stick_mag": 237.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 2.100097000000005,
+        "stick_mag": 223.0
+      },
+      {
+        "overshoot": 6.87115,
+        "settle": 2.0001770000001216,
+        "stick_mag": 167.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.9001130000001467,
+        "stick_mag": 315.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.8001710000000912,
+        "stick_mag": 302.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.700068999999985,
+        "stick_mag": 207.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.5999340000000757,
+        "stick_mag": 143.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.7998740000000453,
+        "stick_mag": 442.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.7000530000000253,
+        "stick_mag": 343.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.5998840000002019,
+        "stick_mag": 230.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.9999199999999746,
+        "stick_mag": 203.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.9000989999999547,
+        "stick_mag": 162.0
+      },
+      {
+        "overshoot": 8.097577999999999,
+        "settle": 0.8000950000000557,
+        "stick_mag": 134.0
+      },
+      {
+        "overshoot": 3.9894527,
+        "settle": 2.2000359999999546,
+        "stick_mag": 142.0
+      },
+      {
+        "overshoot": 3.9894527,
+        "settle": 2.099958999999899,
+        "stick_mag": 172.0
+      },
+      {
+        "overshoot": 3.9894527,
+        "settle": 2.0000330000000304,
+        "stick_mag": 163.0
+      },
+      {
+        "overshoot": 3.9894527,
+        "settle": 0.6000369999999293,
+        "stick_mag": 211.0
+      },
+      {
+        "overshoot": 3.9894527,
+        "settle": 0.4998129999999037,
+        "stick_mag": 148.0
+      },
+      {
+        "overshoot": 3.0293943,
+        "settle": 0.6998289999999088,
+        "stick_mag": 231.0
+      },
+      {
+        "overshoot": 3.0293943,
+        "settle": 0.6000399999998081,
+        "stick_mag": 170.0
+      },
+      {
+        "overshoot": 5.3727635000000005,
+        "settle": 0.6999739999998837,
+        "stick_mag": 202.0
+      },
+      {
+        "overshoot": 5.3727635000000005,
+        "settle": 0.6000469999999041,
+        "stick_mag": 162.0
+      },
+      {
+        "overshoot": 5.3727635000000005,
+        "settle": 0.700305999999955,
+        "stick_mag": 212.0
+      },
+      {
+        "overshoot": 5.3727635000000005,
+        "settle": 0.6001329999999143,
+        "stick_mag": 154.0
+      },
+      {
+        "overshoot": 5.3727635000000005,
+        "settle": 0.8000019999999495,
+        "stick_mag": 347.0
+      },
+      {
+        "overshoot": 5.3727635000000005,
+        "settle": 0.6998470000000907,
+        "stick_mag": 302.0
+      },
+      {
+        "overshoot": 5.3727635000000005,
+        "settle": 0.600009,
+        "stick_mag": 252.0
+      },
+      {
+        "overshoot": 2.0155685,
+        "settle": 0.40015200000016193,
+        "stick_mag": 125.0
+      },
+      {
+        "overshoot": 2.7849644000000002,
+        "settle": 0.5999240000001009,
+        "stick_mag": 121.0
+      },
+      {
+        "overshoot": 2.8768091,
+        "settle": 0.6998740000001362,
+        "stick_mag": 175.0
+      },
+      {
+        "overshoot": 2.8768091,
+        "settle": 0.5997529999999642,
+        "stick_mag": 145.0
+      },
+      {
+        "overshoot": 2.2631099999999997,
+        "settle": 0.9000099999998383,
+        "stick_mag": 212.0
+      },
+      {
+        "overshoot": 2.2631099999999997,
+        "settle": 0.8000519999998232,
+        "stick_mag": 138.0
+      },
+      {
+        "overshoot": 2.2631099999999997,
+        "settle": 0.6999209999999039,
+        "stick_mag": 134.0
+      },
+      {
+        "overshoot": 2.2631099999999997,
+        "settle": 0.8999019999998836,
+        "stick_mag": 128.0
+      },
+      {
+        "overshoot": 2.2631099999999997,
+        "settle": 0.7999939999999697,
+        "stick_mag": 137.0
+      },
+      {
+        "overshoot": 1.5330339999999998,
+        "settle": 0.7999650000001566,
+        "stick_mag": 143.0
+      },
+      {
+        "overshoot": 1.5330339999999998,
+        "settle": 0.6998320000000149,
+        "stick_mag": 124.0
+      },
+      {
+        "overshoot": 1.90776260845,
+        "settle": 0.6999269999998887,
+        "stick_mag": 152.0
+      },
+      {
+        "overshoot": 1.90776260845,
+        "settle": 0.5999750000000859,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 2.2036466999999997,
+        "settle": 1.0008550000000014,
+        "stick_mag": 173.0
+      },
+      {
+        "overshoot": 2.2036466999999997,
+        "settle": 0.9007500000000164,
+        "stick_mag": 164.0
+      },
+      {
+        "overshoot": 2.2036466999999997,
+        "settle": 0.40085499999986496,
+        "stick_mag": 125.0
+      },
+      {
+        "overshoot": 2.724595436,
+        "settle": 0.7000050000001465,
+        "stick_mag": 157.0
+      },
+      {
+        "overshoot": 2.724595436,
+        "settle": 0.5999070000000302,
+        "stick_mag": 140.0
+      },
+      {
+        "overshoot": 5.4328964,
+        "settle": 0.8999049999999897,
+        "stick_mag": 223.0
+      },
+      {
+        "overshoot": 5.4328964,
+        "settle": 0.7999520000000757,
+        "stick_mag": 216.0
+      },
+      {
+        "overshoot": 3.120668,
+        "settle": 0.7000400000001719,
+        "stick_mag": 167.0
+      },
+      {
+        "overshoot": 3.120668,
+        "settle": 0.7001549999999952,
+        "stick_mag": 133.0
+      },
+      {
+        "overshoot": 3.120668,
+        "settle": 0.6002089999999498,
+        "stick_mag": 141.0
+      },
+      {
+        "overshoot": 3.120668,
+        "settle": 0.7006129999999757,
+        "stick_mag": 215.0
+      },
+      {
+        "overshoot": 3.120668,
+        "settle": 0.600599000000102,
+        "stick_mag": 184.0
+      },
+      {
+        "overshoot": 11.42942,
+        "settle": 2.300126000000091,
+        "stick_mag": 317.0
+      },
+      {
+        "overshoot": 11.42942,
+        "settle": 2.2000580000001264,
+        "stick_mag": 312.0
+      },
+      {
+        "overshoot": 11.42942,
+        "settle": 2.1001020000001063,
+        "stick_mag": 248.0
+      },
+      {
+        "overshoot": 11.42942,
+        "settle": 1.099918000000116,
+        "stick_mag": 385.0
+      },
+      {
+        "overshoot": 11.42942,
+        "settle": 0.9997470000000703,
+        "stick_mag": 311.0
+      },
+      {
+        "overshoot": 11.42942,
+        "settle": 0.9001060000000507,
+        "stick_mag": 147.0
+      },
+      {
+        "overshoot": 10.907409999999999,
+        "settle": 2.2000390000000607,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 10.907409999999999,
+        "settle": 1.10020499999996,
+        "stick_mag": 282.0
+      },
+      {
+        "overshoot": 10.907409999999999,
+        "settle": 0.9999560000001111,
+        "stick_mag": 242.0
+      },
+      {
+        "overshoot": 10.907409999999999,
+        "settle": 0.899981999999909,
+        "stick_mag": 178.0
+      },
+      {
+        "overshoot": 10.1746791,
+        "settle": 0.7997740000000704,
+        "stick_mag": 197.0
+      },
+      {
+        "overshoot": 10.1746791,
+        "settle": 0.6995839999999589,
+        "stick_mag": 165.0
+      },
+      {
+        "overshoot": 10.1746791,
+        "settle": 0.6000070000000051,
+        "stick_mag": 125.0
+      },
+      {
+        "overshoot": 10.1746791,
+        "settle": 0.899932999999919,
+        "stick_mag": 448.0
+      },
+      {
+        "overshoot": 10.1746791,
+        "settle": 0.8001819999999498,
+        "stick_mag": 437.0
+      },
+      {
+        "overshoot": 10.1746791,
+        "settle": 0.7000889999999345,
+        "stick_mag": 364.0
+      },
+      {
+        "overshoot": 3.055292999999999,
+        "settle": 0.7999750000001313,
+        "stick_mag": 189.0
+      },
+      {
+        "overshoot": 3.055292999999999,
+        "settle": 0.7001460000001316,
+        "stick_mag": 149.0
+      },
+      {
+        "overshoot": 1.6492390000000001,
+        "settle": 0.9000730000000203,
+        "stick_mag": 133.0
+      }
+    ],
+    "parm": {
+      "ATC_RAT_RLL_P": 0.18,
+      "ATC_RAT_RLL_I": 0.16,
+      "ATC_RAT_RLL_D": 0.018,
+      "ATC_RAT_PIT_P": 0.16,
+      "ATC_RAT_PIT_I": 0.15,
+      "ATC_RAT_PIT_D": 0.012,
+      "ATC_ANG_RLL_P": 3.5,
+      "ATC_ANG_PIT_P": 3.0,
+      "ATC_INPUT_TC": 0.3,
+      "ATC_RATE_R_MAX": 60.0,
+      "ATC_RATE_P_MAX": 60.0,
+      "ATC_ACC_R_MAX": 100.0,
+      "ATC_ACC_P_MAX": 120.0,
+      "ATC_ANGLE_MAX": 25.0,
+      "LOIT_SPEED_MS": 12.5,
+      "LOIT_BRK_ACC_M": 2.5,
+      "LOIT_ACC_MAX_M": 4.572916,
+      "PSC_NE_VEL_P": 2.0,
+      "PSC_NE_VEL_I": 1.0,
+      "PSC_NE_POS_P": 1.0,
+      "PSC_NE_VEL_D": 0.25
+    }
+  },
+  {
+    "label": "7/31 调参前",
+    "rs": {
+      "des_at_limit_pct": 0.0,
+      "act_at_limit_pct": 0.017241379310344827,
+      "max_des": 50.77144,
+      "max_act": 60.98534,
+      "lag_p95": 23.008179600000002,
+      "lag_mean": 7.604285799631729
+    },
+    "mb": {
+      "roll_err_p95": 5.66471403,
+      "roll_err_std": 2.3593484264538964
+    },
+    "ovs": [
+      {
+        "overshoot": 9.953423999999998,
+        "settle": 0.6000569999999925,
+        "stick_mag": 127.0
+      },
+      {
+        "overshoot": 9.953423999999998,
+        "settle": 1.4999480000000176,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 9.953423999999998,
+        "settle": 1.4000110000000632,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 9.953423999999998,
+        "settle": 1.2999790000000075,
+        "stick_mag": 423.0
+      },
+      {
+        "overshoot": 9.9952202,
+        "settle": 0.7998329999999214,
+        "stick_mag": 167.0
+      },
+      {
+        "overshoot": 9.9952202,
+        "settle": 0.699626999999964,
+        "stick_mag": 168.0
+      },
+      {
+        "overshoot": 9.9952202,
+        "settle": 0.5999859999999444,
+        "stick_mag": 151.0
+      },
+      {
+        "overshoot": 9.9952202,
+        "settle": 4.500032000000033,
+        "stick_mag": 383.0
+      },
+      {
+        "overshoot": 9.9952202,
+        "settle": 4.399940000000015,
+        "stick_mag": 424.0
+      },
+      {
+        "overshoot": 9.9952202,
+        "settle": 4.30001900000002,
+        "stick_mag": 374.0
+      },
+      {
+        "overshoot": 6.7700688,
+        "settle": 0.9999820000000454,
+        "stick_mag": 352.0
+      },
+      {
+        "overshoot": 6.7700688,
+        "settle": 0.9000550000000658,
+        "stick_mag": 338.0
+      },
+      {
+        "overshoot": 6.7700688,
+        "settle": 0.8000250000000051,
+        "stick_mag": 135.0
+      },
+      {
+        "overshoot": 8.409823,
+        "settle": 1.2000269999999773,
+        "stick_mag": 434.0
+      },
+      {
+        "overshoot": 8.409823,
+        "settle": 1.0999089999999114,
+        "stick_mag": 437.0
+      },
+      {
+        "overshoot": 8.409823,
+        "settle": 1.0000390000000152,
+        "stick_mag": 181.0
+      },
+      {
+        "overshoot": 8.409823,
+        "settle": 1.000218000000018,
+        "stick_mag": 140.0
+      },
+      {
+        "overshoot": 2.7760033,
+        "settle": 0.699991999999952,
+        "stick_mag": 122.0
+      },
+      {
+        "overshoot": 2.7760033,
+        "settle": 0.6000619999999799,
+        "stick_mag": 121.0
+      },
+      {
+        "overshoot": 2.7760033,
+        "settle": 0.7999399999999923,
+        "stick_mag": 163.0
+      },
+      {
+        "overshoot": 2.7760033,
+        "settle": 0.6997140000000854,
+        "stick_mag": 149.0
+      },
+      {
+        "overshoot": 2.7760033,
+        "settle": 0.5999860000000581,
+        "stick_mag": 122.0
+      },
+      {
+        "overshoot": 9.426433,
+        "settle": 2.3000879999999597,
+        "stick_mag": 218.0
+      },
+      {
+        "overshoot": 9.426433,
+        "settle": 1.2999119999999493,
+        "stick_mag": 316.0
+      },
+      {
+        "overshoot": 9.426433,
+        "settle": 1.200097000000028,
+        "stick_mag": 362.0
+      },
+      {
+        "overshoot": 9.426433,
+        "settle": 1.1001449999999977,
+        "stick_mag": 356.0
+      },
+      {
+        "overshoot": 9.426433,
+        "settle": 1.0000759999999218,
+        "stick_mag": 441.0
+      },
+      {
+        "overshoot": 9.426433,
+        "settle": 0.8999089999999796,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 9.426433,
+        "settle": 0.8000579999999218,
+        "stick_mag": 341.0
+      },
+      {
+        "overshoot": 7.716923000000001,
+        "settle": 0.899797000000035,
+        "stick_mag": 396.0
+      },
+      {
+        "overshoot": 7.716923000000001,
+        "settle": 0.7999859999999899,
+        "stick_mag": 387.0
+      },
+      {
+        "overshoot": 7.716923000000001,
+        "settle": 0.8998739999999543,
+        "stick_mag": 278.0
+      },
+      {
+        "overshoot": 7.716923000000001,
+        "settle": 0.7997719999999617,
+        "stick_mag": 283.0
+      },
+      {
+        "overshoot": 7.312213,
+        "settle": 1.1000870000000305,
+        "stick_mag": 355.0
+      },
+      {
+        "overshoot": 7.312213,
+        "settle": 1.0000059999999849,
+        "stick_mag": 405.0
+      },
+      {
+        "overshoot": 7.312213,
+        "settle": 0.9001050000000532,
+        "stick_mag": 400.0
+      },
+      {
+        "overshoot": 7.312213,
+        "settle": 1.1995620000000145,
+        "stick_mag": 331.0
+      },
+      {
+        "overshoot": 7.312213,
+        "settle": 1.100041000000033,
+        "stick_mag": 250.0
+      },
+      {
+        "overshoot": 7.312213,
+        "settle": 0.9999809999999343,
+        "stick_mag": 212.0
+      },
+      {
+        "overshoot": 7.2823142,
+        "settle": 0.7997890000000325,
+        "stick_mag": 250.0
+      },
+      {
+        "overshoot": 7.2823142,
+        "settle": 0.700076000000081,
+        "stick_mag": 175.0
+      },
+      {
+        "overshoot": 7.2823142,
+        "settle": 0.7999810000000025,
+        "stick_mag": 288.0
+      },
+      {
+        "overshoot": 7.2823142,
+        "settle": 0.6999609999999166,
+        "stick_mag": 210.0
+      },
+      {
+        "overshoot": 2.727964,
+        "settle": 0.9999830000000429,
+        "stick_mag": 209.0
+      },
+      {
+        "overshoot": 2.727964,
+        "settle": 0.8998709999999619,
+        "stick_mag": 218.0
+      },
+      {
+        "overshoot": 2.727964,
+        "settle": 0.799761999999987,
+        "stick_mag": 190.0
+      },
+      {
+        "overshoot": 3.1436295000000003,
+        "settle": 0.900258000000008,
+        "stick_mag": 221.0
+      },
+      {
+        "overshoot": 3.1436295000000003,
+        "settle": 0.800027,
+        "stick_mag": 217.0
+      },
+      {
+        "overshoot": 3.1436295000000003,
+        "settle": 0.7002560000000813,
+        "stick_mag": 122.0
+      },
+      {
+        "overshoot": 2.3237299999999994,
+        "settle": 0.8997420000000602,
+        "stick_mag": 212.0
+      },
+      {
+        "overshoot": 2.3237299999999994,
+        "settle": 0.7998050000001058,
+        "stick_mag": 213.0
+      },
+      {
+        "overshoot": 2.3237299999999994,
+        "settle": 0.6998930000000883,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 1.722919,
+        "settle": 0.799980000000005,
+        "stick_mag": 136.0
+      },
+      {
+        "overshoot": 1.722919,
+        "settle": 0.7001510000000053,
+        "stick_mag": 133.0
+      },
+      {
+        "overshoot": 1.722919,
+        "settle": 0.7997080000000096,
+        "stick_mag": 147.0
+      },
+      {
+        "overshoot": 1.722919,
+        "settle": 0.6999339999999847,
+        "stick_mag": 130.0
+      },
+      {
+        "overshoot": 1.3013103,
+        "settle": 0.7997230000000854,
+        "stick_mag": 133.0
+      },
+      {
+        "overshoot": 1.3013103,
+        "settle": 0.700121000000081,
+        "stick_mag": 122.0
+      },
+      {
+        "overshoot": 1.5070845,
+        "settle": 0.8000140000001466,
+        "stick_mag": 134.0
+      },
+      {
+        "overshoot": 1.5070845,
+        "settle": 0.6999640000001364,
+        "stick_mag": 127.0
+      },
+      {
+        "overshoot": 10.889206,
+        "settle": 1.300068999999894,
+        "stick_mag": 405.0
+      },
+      {
+        "overshoot": 10.889206,
+        "settle": 1.2001809999999296,
+        "stick_mag": 412.0
+      },
+      {
+        "overshoot": 10.889206,
+        "settle": 1.1000049999997827,
+        "stick_mag": 299.0
+      },
+      {
+        "overshoot": 10.889206,
+        "settle": 4.70039399999996,
+        "stick_mag": 242.0
+      },
+      {
+        "overshoot": 10.889206,
+        "settle": 4.600330999999869,
+        "stick_mag": 157.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 2.3004029999999602,
+        "stick_mag": 440.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 2.2002410000000054,
+        "stick_mag": 427.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 2.1003759999998692,
+        "stick_mag": 218.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 0.8998630000000958,
+        "stick_mag": 335.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 0.8000200000001314,
+        "stick_mag": 293.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 0.6998730000000251,
+        "stick_mag": 262.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 1.2997609999999895,
+        "stick_mag": 379.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 1.1999900000000707,
+        "stick_mag": 412.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 1.0999759999999696,
+        "stick_mag": 167.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 1.4000539999999546,
+        "stick_mag": 326.0
+      },
+      {
+        "overshoot": 10.974039999999999,
+        "settle": 1.3001480000000356,
+        "stick_mag": 201.0
+      },
+      {
+        "overshoot": 9.76203,
+        "settle": 0.9998029999999289,
+        "stick_mag": 385.0
+      },
+      {
+        "overshoot": 9.76203,
+        "settle": 0.899742999999944,
+        "stick_mag": 341.0
+      },
+      {
+        "overshoot": 9.76203,
+        "settle": 2.9999219999999696,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 9.76203,
+        "settle": 2.8999770000000353,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 9.76203,
+        "settle": 2.7995509999998376,
+        "stick_mag": 346.0
+      },
+      {
+        "overshoot": 9.76203,
+        "settle": 1.2000009999999293,
+        "stick_mag": 401.0
+      },
+      {
+        "overshoot": 9.76203,
+        "settle": 1.1000389999999243,
+        "stick_mag": 327.0
+      },
+      {
+        "overshoot": 2.775503,
+        "settle": 0.7999529999999595,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 6.353168999999999,
+        "settle": 0.8999710000000505,
+        "stick_mag": 331.0
+      },
+      {
+        "overshoot": 6.353168999999999,
+        "settle": 0.8000130000000354,
+        "stick_mag": 314.0
+      },
+      {
+        "overshoot": 6.60051,
+        "settle": 0.8002459999997882,
+        "stick_mag": 121.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 0.9000560000001769,
+        "stick_mag": 289.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 0.7999650000001566,
+        "stick_mag": 302.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 0.7000820000000658,
+        "stick_mag": 201.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 2.3001740000001973,
+        "stick_mag": 265.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 2.2000370000000657,
+        "stick_mag": 167.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 0.9999720000000707,
+        "stick_mag": 297.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 0.9001470000000609,
+        "stick_mag": 313.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 0.7999040000001969,
+        "stick_mag": 289.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 4.499728999999888,
+        "stick_mag": 351.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 4.399803999999904,
+        "stick_mag": 406.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 4.29994099999999,
+        "stick_mag": 427.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 2.899879999999939,
+        "stick_mag": 292.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 2.7999919999999747,
+        "stick_mag": 254.0
+      },
+      {
+        "overshoot": 9.648642,
+        "settle": 2.699854999999843,
+        "stick_mag": 180.0
+      },
+      {
+        "overshoot": 5.776779100000001,
+        "settle": 0.7997659999998632,
+        "stick_mag": 324.0
+      },
+      {
+        "overshoot": 5.776779100000001,
+        "settle": 0.6997969999999896,
+        "stick_mag": 249.0
+      },
+      {
+        "overshoot": 3.857958,
+        "settle": 0.7000789999999597,
+        "stick_mag": 167.0
+      },
+      {
+        "overshoot": 6.070060000000001,
+        "settle": 1.1001369999999042,
+        "stick_mag": 338.0
+      },
+      {
+        "overshoot": 6.070060000000001,
+        "settle": 1.0000339999999142,
+        "stick_mag": 337.0
+      },
+      {
+        "overshoot": 6.070060000000001,
+        "settle": 0.9001069999999345,
+        "stick_mag": 230.0
+      },
+      {
+        "overshoot": 6.070060000000001,
+        "settle": 1.100149999999985,
+        "stick_mag": 201.0
+      },
+      {
+        "overshoot": 3.0361409999999998,
+        "settle": 0.7003089999998338,
+        "stick_mag": 202.0
+      },
+      {
+        "overshoot": 2.9991756,
+        "settle": 0.6001879999998891,
+        "stick_mag": 183.0
+      },
+      {
+        "overshoot": 2.9991756,
+        "settle": 0.5002990000000409,
+        "stick_mag": 125.0
+      },
+      {
+        "overshoot": 2.019876,
+        "settle": 0.899808000000121,
+        "stick_mag": 142.0
+      },
+      {
+        "overshoot": 1.3179640000000004,
+        "settle": 0.7999959999999646,
+        "stick_mag": 139.0
+      },
+      {
+        "overshoot": 2.992098,
+        "settle": 0.8000259999998889,
+        "stick_mag": 151.0
+      },
+      {
+        "overshoot": 2.992098,
+        "settle": 0.6999519999999393,
+        "stick_mag": 134.0
+      },
+      {
+        "overshoot": 1.9183137000000001,
+        "settle": 0.7000870000001669,
+        "stick_mag": 149.0
+      },
+      {
+        "overshoot": 1.9183137000000001,
+        "settle": 0.5999870000000556,
+        "stick_mag": 135.0
+      },
+      {
+        "overshoot": 7.6843369999999975,
+        "settle": 0.8999200000000656,
+        "stick_mag": 257.0
+      },
+      {
+        "overshoot": 7.6843369999999975,
+        "settle": 0.799972999999909,
+        "stick_mag": 172.0
+      },
+      {
+        "overshoot": 7.6843369999999975,
+        "settle": 0.6999210000001312,
+        "stick_mag": 168.0
+      },
+      {
+        "overshoot": 7.6843369999999975,
+        "settle": 0.5999540000000252,
+        "stick_mag": 131.0
+      },
+      {
+        "overshoot": 7.6843369999999975,
+        "settle": 0.6999450000000706,
+        "stick_mag": 169.0
+      },
+      {
+        "overshoot": 7.380459999999999,
+        "settle": 1.1998610000000554,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 6.493510000000001,
+        "settle": 1.100018000000091,
+        "stick_mag": 427.0
+      },
+      {
+        "overshoot": 6.472902,
+        "settle": 0.9999770000001718,
+        "stick_mag": 248.0
+      },
+      {
+        "overshoot": 3.522654,
+        "settle": 0.7999630000001616,
+        "stick_mag": 175.0
+      },
+      {
+        "overshoot": 3.522654,
+        "settle": 0.7000170000001162,
+        "stick_mag": 146.0
+      },
+      {
+        "overshoot": 7.1199650000000005,
+        "settle": 0.6998410000001059,
+        "stick_mag": 137.0
+      },
+      {
+        "overshoot": 7.1199650000000005,
+        "settle": 0.9001399999999649,
+        "stick_mag": 334.0
+      },
+      {
+        "overshoot": 7.826154,
+        "settle": 0.7997689999999693,
+        "stick_mag": 297.0
+      },
+      {
+        "overshoot": 9.0360351,
+        "settle": 0.8008519999998498,
+        "stick_mag": 180.0
+      },
+      {
+        "overshoot": 9.0360351,
+        "settle": 0.7008829999999762,
+        "stick_mag": 133.0
+      },
+      {
+        "overshoot": 9.0360351,
+        "settle": 2.4002689999999802,
+        "stick_mag": 410.0
+      },
+      {
+        "overshoot": 9.0360351,
+        "settle": 2.3003490000000966,
+        "stick_mag": 374.0
+      },
+      {
+        "overshoot": 9.0360351,
+        "settle": 2.200217000000066,
+        "stick_mag": 225.0
+      },
+      {
+        "overshoot": 3.411022000000001,
+        "settle": 1.2002420000001166,
+        "stick_mag": 446.0
+      },
+      {
+        "overshoot": 8.9205449,
+        "settle": 4.300205999999889,
+        "stick_mag": 160.0
+      },
+      {
+        "overshoot": 8.9205449,
+        "settle": 3.299972000000025,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 8.9205449,
+        "settle": 3.2002149999998437,
+        "stick_mag": 445.0
+      },
+      {
+        "overshoot": 8.9205449,
+        "settle": 3.100108999999975,
+        "stick_mag": 189.0
+      },
+      {
+        "overshoot": 4.386919,
+        "settle": 0.7999899999999798,
+        "stick_mag": 182.0
+      },
+      {
+        "overshoot": 4.386919,
+        "settle": 0.699771999999939,
+        "stick_mag": 143.0
+      },
+      {
+        "overshoot": 8.3603977,
+        "settle": 1.0000099999999748,
+        "stick_mag": 242.0
+      },
+      {
+        "overshoot": 8.3603977,
+        "settle": 0.8998449999999139,
+        "stick_mag": 162.0
+      },
+      {
+        "overshoot": 8.3603977,
+        "settle": 2.2003590000001623,
+        "stick_mag": 149.0
+      },
+      {
+        "overshoot": 4.320249,
+        "settle": 0.7999920000002021,
+        "stick_mag": 155.0
+      },
+      {
+        "overshoot": 4.320249,
+        "settle": 0.6998690000000352,
+        "stick_mag": 144.0
+      },
+      {
+        "overshoot": 4.320249,
+        "settle": 0.9998020000000452,
+        "stick_mag": 263.0
+      },
+      {
+        "overshoot": 4.320249,
+        "settle": 0.899887999999919,
+        "stick_mag": 269.0
+      },
+      {
+        "overshoot": 4.320249,
+        "settle": 0.7999469999999747,
+        "stick_mag": 169.0
+      },
+      {
+        "overshoot": 4.007370000000001,
+        "settle": 1.0000660000000607,
+        "stick_mag": 198.0
+      },
+      {
+        "overshoot": 4.007370000000001,
+        "settle": 0.8998320000000604,
+        "stick_mag": 126.0
+      },
+      {
+        "overshoot": 4.007370000000001,
+        "settle": 0.8000119999999242,
+        "stick_mag": 120.0
+      },
+      {
+        "overshoot": 11.0682719,
+        "settle": 0.7001929999998993,
+        "stick_mag": 187.0
+      },
+      {
+        "overshoot": 11.0682719,
+        "settle": 0.59991500000001,
+        "stick_mag": 165.0
+      },
+      {
+        "overshoot": 7.6297983,
+        "settle": 0.6000750000000608,
+        "stick_mag": 156.0
+      },
+      {
+        "overshoot": 7.6297983,
+        "settle": 0.5001270000000204,
+        "stick_mag": 150.0
+      },
+      {
+        "overshoot": 7.6297983,
+        "settle": 0.3998780000001716,
+        "stick_mag": 130.0
+      },
+      {
+        "overshoot": 7.6297983,
+        "settle": 0.999990999999909,
+        "stick_mag": 281.0
+      },
+      {
+        "overshoot": 7.6297983,
+        "settle": 0.8998739999999543,
+        "stick_mag": 198.0
+      },
+      {
+        "overshoot": 8.1725993,
+        "settle": 0.7999740000000202,
+        "stick_mag": 152.0
+      },
+      {
+        "overshoot": 10.884533410000001,
+        "settle": 3.5000840000000153,
+        "stick_mag": 439.0
+      },
+      {
+        "overshoot": 10.884533410000001,
+        "settle": 3.399896000000126,
+        "stick_mag": 431.0
+      },
+      {
+        "overshoot": 10.884533410000001,
+        "settle": 3.3000879999999597,
+        "stick_mag": 268.0
+      },
+      {
+        "overshoot": 10.884533410000001,
+        "settle": 0.700025000000096,
+        "stick_mag": 341.0
+      },
+      {
+        "overshoot": 10.884533410000001,
+        "settle": 0.599913000000015,
+        "stick_mag": 223.0
+      },
+      {
+        "overshoot": 10.884533410000001,
+        "settle": 2.6000289999999495,
+        "stick_mag": 324.0
+      },
+      {
+        "overshoot": 10.884533410000001,
+        "settle": 2.499966000000086,
+        "stick_mag": 157.0
+      },
+      {
+        "overshoot": 5.9312137,
+        "settle": 1.09981700000003,
+        "stick_mag": 363.0
+      },
+      {
+        "overshoot": 5.9312137,
+        "settle": 0.9999279999999544,
+        "stick_mag": 234.0
+      },
+      {
+        "overshoot": 5.9312137,
+        "settle": 0.9000260000000253,
+        "stick_mag": 131.0
+      },
+      {
+        "overshoot": 10.5463829,
+        "settle": 1.4998490000000402,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 10.5463829,
+        "settle": 1.4000209999999242,
+        "stick_mag": 450.0
+      },
+      {
+        "overshoot": 10.5463829,
+        "settle": 1.2998059999999896,
+        "stick_mag": 342.0
+      },
+      {
+        "overshoot": 10.5463829,
+        "settle": 1.999943999999914,
+        "stick_mag": 325.0
+      },
+      {
+        "overshoot": 6.3343739999999995,
+        "settle": 1.1000770000000557,
+        "stick_mag": 375.0
+      },
+      {
+        "overshoot": 6.3343739999999995,
+        "settle": 0.9997690000000148,
+        "stick_mag": 400.0
+      },
+      {
+        "overshoot": 6.3343739999999995,
+        "settle": 0.9001399999999649,
+        "stick_mag": 185.0
+      },
+      {
+        "overshoot": 4.776039,
+        "settle": 0.899904000000106,
+        "stick_mag": 188.0
+      },
+      {
+        "overshoot": 3.9026810000000003,
+        "settle": 0.8000670000001264,
+        "stick_mag": 231.0
+      },
+      {
+        "overshoot": 3.3503249999999998,
+        "settle": 0.6998889999999847,
+        "stick_mag": 181.0
+      },
+      {
+        "overshoot": 2.036923,
+        "settle": 0.799972999999909,
+        "stick_mag": 209.0
+      },
+      {
+        "overshoot": 1.5371286100000001,
+        "settle": 0.7000849999999446,
+        "stick_mag": 202.0
+      }
+    ],
+    "parm": {
+      "ATC_RAT_RLL_P": 0.18,
+      "ATC_RAT_RLL_I": 0.16,
+      "ATC_RAT_RLL_D": 0.018,
+      "ATC_RAT_PIT_P": 0.16,
+      "ATC_RAT_PIT_I": 0.15,
+      "ATC_RAT_PIT_D": 0.012,
+      "ATC_ANG_RLL_P": 3.5,
+      "ATC_ANG_PIT_P": 3.0,
+      "ATC_INPUT_TC": 0.3,
+      "ATC_RATE_R_MAX": 60.0,
+      "ATC_RATE_P_MAX": 60.0,
+      "ATC_ACC_R_MAX": 100.0,
+      "ATC_ACC_P_MAX": 120.0,
+      "ATC_ANGLE_MAX": 25.0,
+      "LOIT_SPEED_MS": 12.5,
+      "LOIT_BRK_ACC_M": 2.5,
+      "LOIT_ACC_MAX_M": 4.572916,
+      "PSC_NE_VEL_P": 2.0,
+      "PSC_NE_VEL_I": 1.0,
+      "PSC_NE_POS_P": 1.0,
+      "PSC_NE_VEL_D": 0.25
+    }
+  }
+]
